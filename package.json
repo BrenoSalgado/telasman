@@ -1,0 +1,10 @@
+{
+  "name": "site-telasman",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node teste.mjs",
+    "dev": "node build.mjs && node servidor.mjs"
+  }
+}

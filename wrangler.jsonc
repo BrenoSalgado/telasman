@@ -1,0 +1,10 @@
+// Cloudflare: publica a pasta site/ gerada por "node build.mjs". Não há código rodando no servidor.
+{
+  "name": "telasman",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

@@ -1,0 +1,6 @@
+site/
+*.zip
+node_modules/
+# anotações internas da fábrica, ficam só no computador
+PLANO.md
+COMO-PUBLICAR.md
